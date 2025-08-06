@@ -1,0 +1,24 @@
+{
+  "url": "https://www.husqvarna.com/uk/",
+
+  "headerMenus": [
+    "Products",
+    "Parts & Accessories",
+    "Services",
+    "Professionals",
+    "Learn & Discover",
+    "Online Offers"
+  ],
+  "productsSubMenus": [
+    "Sawing & Cutting",
+    "Lawn Mowing",
+    "Trimming & Clearing",
+    "Soil, Turf & Grounds Care",
+    "Cleaning",
+    "Battery Powered",
+    "Equipment, Clothing & Consumables",
+    "Parts & Accessories"
+  ],
+  "ProductTobeSearched": "Husqvarna 120 Mark 2",
+  "expandSectionProduct": "Leaf Blowers"
+}

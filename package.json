@@ -1,0 +1,16 @@
+{
+  "name": "husqvarna-playwright-framework",
+  "version": "1.0.0",
+  "scripts": {
+    "test:all": "npx playwright test --project=chromium",
+    "test1": "npx playwright test tests/scenario1_HomePage.spec.ts --project=firefox",
+    "test2": "npx playwright test chrome tests/scenario2_AddToCart.spec.ts",
+    "test3": "npx playwright test chrome tests/scenario3_ExploreAndFilter.spec.ts",
+    "test4": "npx playwright test chrome tests/scenario4_ExternalLink.spec.ts",
+    "test5": "npx playwright test tests/scenario5_DeleteItem.spec.ts --project=chromium"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.43.0",
+    "typescript": "^5.0.4"
+  }
+}

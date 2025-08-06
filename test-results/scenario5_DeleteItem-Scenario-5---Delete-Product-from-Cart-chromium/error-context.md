@@ -1,0 +1,48 @@
+# Page snapshot
+
+```yaml
+- banner:
+  - navigation:
+    - link "button.closecheckout.alt Continue Shopping":
+      - /url: https://www.husqvarna.com/uk/
+      - img "button.closecheckout.alt"
+      - text: Continue Shopping
+    - link "Husqvarna":
+      - /url: https://www.husqvarna.com/uk/
+      - img "Husqvarna"
+- main:
+  - text: 120 Mark II was removed from basket undo
+  - img "trash icon"
+  - heading "Your basket" [level=3]
+  - heading "Delivery" [level=3]
+  - heading "Payment" [level=3]
+  - heading "Checkout" [level=1]
+  - heading "Your basket is empty" [level=2]
+  - paragraph: Continue shopping and come back to complete your order
+  - link "Continue Shopping":
+    - /url: https://www.husqvarna.com/uk/
+- contentinfo:
+  - separator
+  - img "American Express"
+  - img "Visa"
+  - img "Mastercard"
+  - img "Klarna"
+  - img "PayPal"
+  - img "GooglePay"
+  - img "ApplePay"
+  - paragraph
+  - text: © Husqvarna AB (publ). All rights reserved
+  - link "Cookie Policy":
+    - /url: https://www.husqvarna.com/uk/cookies/
+  - link "Ecommerce Terms and Conditions":
+    - /url: https://www.husqvarna.com/uk/e-store-terms/
+  - link "Terms of Use":
+    - /url: https://www.husqvarna.com/uk/terms-of-use/
+  - link "Imprint":
+    - /url: https://www.husqvarna.com/uk/imprint/
+  - link "Privacy Notice":
+    - /url: https://privacyportal.husqvarnagroup.com/uk/privacy-notice/
+  - link "Return Guidelines":
+    - /url: https://www.husqvarna.com/uk/return-guidelines/
+  - paragraph
+```

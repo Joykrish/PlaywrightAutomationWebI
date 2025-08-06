@@ -1,0 +1,12 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="34.615008">
+<testsuite name="scenario5_DeleteItem.spec.ts" timestamp="2025-08-05T12:44:06.837Z" hostname="" tests="1" failures="0" skipped="0" time="29.643" errors="0">
+<testcase name="Scenario 5 - Delete Product from Cart" classname="scenario5_DeleteItem.spec.ts" time="29.643">
+<system-out>
+<![CDATA[Price tag is visible
+Cart Count: 1
+Actual Text: Your basket is empty
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

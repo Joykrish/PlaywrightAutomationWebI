@@ -1,0 +1,359 @@
+# Page snapshot
+
+```yaml
+- paragraph: It looks like you are in India. Change country to see content specific for your markets
+- combobox "Select market":
+  - option "India (English)" [selected]
+  - option "Other country or area"
+- button "Go to India (English)"
+- button "Close country suggestion banner"
+- navigation "Top banner":
+  - list:
+    - listitem:
+      - link "Check out the latest Husqvarna offers":
+        - /url: /uk/learn-and-discover/currently-available-online/
+    - listitem:
+      - link "Free Delivery":
+        - /url: /uk/ecom-frequently-asked-questions/
+    - listitem:
+      - link "Ecommerce Return Policy":
+        - /url: /uk/return-guidelines/
+- banner "Main":
+  - button "Skip Navigation"
+  - text: Forest & Garden –
+  - button "GB, English"
+  - navigation "Services":
+    - list:
+      - listitem:
+        - link "Product support":
+          - /url: /uk/support/
+      - listitem:
+        - link "Register product":
+          - /url: /uk/support/product-registration/
+      - listitem:
+        - link "Select store":
+          - /url: /uk/dealer-locator/
+      - listitem:
+        - link "Contact us":
+          - /url: /uk/support/contact-us/
+  - navigation "Global":
+    - link "Home":
+      - /url: /uk/
+    - button "Products"
+    - button "Parts & Accessories"
+    - button "Services"
+    - button "Professionals"
+    - button "Learn & Discover"
+    - link "Online Offers":
+      - /url: /uk/learn-and-discover/currently-available-online/
+    - button "Open search"
+    - link "Find a dealer":
+      - /url: /uk/dealer-locator/
+    - button "Shopping cart"
+- navigation "breadcrumb":
+  - list:
+    - listitem:
+      - link "Home":
+        - /url: /uk/
+      - text: /
+    - listitem: Leaf Blowers
+- main:
+  - heading "Leaf Blowers" [level=1]
+  - text: Product categories
+  - navigation:
+    - list:
+      - listitem:
+        - link "View all(18)":
+          - /url: /uk/leaf-blowers/
+      - listitem:
+        - link "Professional Leaf Blowers(5)":
+          - /url: /uk/leaf-blowers/professional-blowers/
+      - listitem:
+        - link "Battery leaf blowers & Electric leaf blowers(11)":
+          - /url: /uk/leaf-blowers/battery-electric-leaf-blowers/
+      - listitem:
+        - link "Petrol Leaf Blowers(6)":
+          - /url: /uk/leaf-blowers/petrol-leaf-blowers/
+  - text: Filters
+  - button "Filter by Price" [expanded]:
+    - text: Price
+    - img
+  - group "Range selection between 110 and 850":
+    - paragraph
+    - text: Range selection between 110 and 850 £110.00
+    - slider "£110.00": "110"
+    - text: £850.00
+    - slider "£850.00": "850"
+  - button "Filter by Power/fuel type" [expanded]:
+    - text: Power/fuel type
+    - img
+  - checkbox "Battery"
+  - text: Battery
+  - checkbox "Petrol"
+  - text: Petrol
+  - button "Clear all" [disabled]
+  - paragraph: Buy a new leaf blower and skip unnecessary hard work. Get rid of leaves, grass, sand and gravel with an efficient leaf blower. We offer both petrol and battery leaf blowers, handheld or backpack.
+  - button "Compare"
+  - button "Sort by"
+  - heading "All products" [level=2]
+  - img "Battery Backpack blower 340iBT"
+  - link "Leaf Blowers":
+    - /url: /uk/leaf-blowers/about/
+    - text: Read more about Leaf Blowers
+  - link "See more details about Aspire™ B8X-P4A, Out of stock, product rating 5 of 5":
+    - /url: /uk/leaf-blowers/aspire-b8x-p4a/
+    - text: Battery & Cordless Leaf Blowers
+    - heading "Aspire™ B8X-P4A" [level=3]
+    - img
+    - img
+    - img
+    - img
+    - img
+    - text: 5.0 (1) Max Blow force 8 N Weight (excl. battery) 2 kg From £119.99 Incl. VAT
+  - button "Out of stock" [disabled]
+  - link "See more details about Aspire™ B8X-P4A with battery and charger, Available online, product rating 5 of 5":
+    - /url: /uk/leaf-blowers/aspire-b8x-p4a-with-battery-and-charger/
+    - text: Battery & Cordless Leaf Blowers
+    - heading "Aspire™ B8X-P4A with battery and charger" [level=3]
+    - img
+    - img
+    - img
+    - img
+    - img
+    - text: 5.0 (1) Max Blow force 8 N Weight (excl. battery) 2 kg From £199.99 Incl. VAT
+  - button "Add Aspire™ B8X-P4A with battery and charger to cart"
+  - link "See more details about 120iB, Out of stock, product rating 5 of 5":
+    - /url: /uk/leaf-blowers/120ib/
+    - status: Bli-X 36V SYSTEM
+    - text: Battery & Cordless Leaf Blowers
+    - heading "120iB" [level=3]
+    - img
+    - img
+    - img
+    - img
+    - img
+    - text: 5.0 (2) Max Blow force 9.6 N Weight (excl. battery) 2 kg From £139.99 RRP incl. VAT
+  - link "See more details about 120iB with battery and charger, Out of stock, product rating 5 of 5":
+    - /url: /uk/leaf-blowers/120ib-with-battery-and-charger/
+    - status: Bli-X 36V SYSTEM
+    - text: Battery & Cordless Leaf Blowers
+    - heading "120iB with battery and charger" [level=3]
+    - img
+    - img
+    - img
+    - img
+    - img
+    - text: 5.0 (2) Max Blow force 9.6 N Weight (excl. battery) 2 kg From £279.00 RRP incl. VAT
+  - link "See more details about 120iBV, Available online":
+    - /url: /uk/leaf-blowers/120ibv/
+    - status: Save £20!
+    - status: Offer
+    - text: Battery & Cordless Leaf Blowers
+    - heading "120iBV" [level=3]
+    - text: Max Blow force 7.2 N Weight (excl. battery) 4.6 kg From £159.99 From £179.99 Incl. VAT
+  - button "Add 120iBV to cart"
+  - link "See more details about 120iBV with battery and charger, Available online":
+    - /url: /uk/leaf-blowers/120ibv-with-battery-and-charger/
+    - status: Save £30!
+    - status: Offer
+    - text: Battery & Cordless Leaf Blowers
+    - heading "120iBV with battery and charger" [level=3]
+    - text: Max Blow force 7.2 N Weight (excl. battery) 4.6 kg From £279.00 From £309.00 Incl. VAT
+  - button "Add 120iBV with battery and charger to cart"
+  - link "See more details about 125B, Out of stock, product rating 4.4 of 5":
+    - /url: /uk/leaf-blowers/125b/
+    - text: Petrol Leaf Blowers
+    - heading "125B" [level=3]
+    - img
+    - img
+    - img
+    - img
+    - img
+    - text: 4.4 (325) Max Blow force 12.5 N Weight (complete product w/o side packed articles) 4.26 kg From £299.00 RRP incl. VAT
+  - link "See more details about 125BVx, Out of stock, product rating 4.5 of 5":
+    - /url: /uk/leaf-blowers/125bvx/
+    - status: Offer
+    - text: Petrol Leaf Blowers
+    - heading "125BVx" [level=3]
+    - img
+    - img
+    - img
+    - img
+    - img
+    - text: 4.5 (181) Max Blow force 12.5 N Weight (complete product w/o side packed articles) 4.35 kg From £369.00 RRP incl. VAT
+  - link "See more details about 230iB, Out of stock, product rating 5 of 5":
+    - /url: /uk/leaf-blowers/230ib/
+    - status: Save £20!
+    - status: Offer
+    - text: Battery & Cordless Leaf Blowers
+    - heading "230iB" [level=3]
+    - img
+    - img
+    - img
+    - img
+    - img
+    - text: 5.0 (1) Max Blow force 19.6 N Battery voltage 36 V From £169.99 From £199.99 RRP incl. VAT
+  - link "See more details about 230iB with battery and charger, Out of stock, product rating 5 of 5":
+    - /url: /uk/leaf-blowers/230ib-with-battery-and-charger/
+    - status: Save £30!
+    - status: Offer
+    - text: Battery & Cordless Leaf Blowers
+    - heading "230iB with battery and charger" [level=3]
+    - img
+    - img
+    - img
+    - img
+    - img
+    - text: 5.0 (1) Max Blow force 19.6 N Weight (excl. battery) 2.5 kg From £279.00 From £329.00 RRP incl. VAT
+  - link "See more details about 340iBT, Out of stock, product rating 5 of 5":
+    - /url: /uk/leaf-blowers/340ibt/
+    - status: Save £50!
+    - status: Offer
+    - text: Battery & Cordless Leaf Blowers
+    - heading "340iBT" [level=3]
+    - img
+    - img
+    - img
+    - img
+    - img
+    - text: 5.0 (9) Max Blow force 17 N Weight (excl. battery) 6.3 kg From £499.00 From £549.00 RRP incl. VAT
+  - progressbar
+  - img
+  - text: Showing 12 of 19
+  - button "Load 7 more products": Load more
+  - heading "Also view" [level=2]
+  - link "Learn more About leaf blowers":
+    - /url: /uk/leaf-blowers/about/
+    - paragraph: Learn more
+    - heading "About leaf blowers" [level=3]
+  - link "Learn more About professional blowers":
+    - /url: /uk/leaf-blowers/professional-blowers/about/
+    - paragraph: Learn more
+    - heading "About professional blowers" [level=3]
+  - link "Buying Advice Buying a leaf blower":
+    - /url: /uk/learn-and-discover/buying-a-leaf-blower/
+    - paragraph: Buying Advice
+    - heading "Buying a leaf blower" [level=3]
+  - link "Learn more Services by Husqvarna":
+    - /url: /uk/services/services-by-husqvarna/
+    - paragraph: Learn more
+    - heading "Services by Husqvarna" [level=3]
+  - link "Learn more Husqvarna Connect":
+    - /url: /uk/services/husqvarna-connect/
+    - paragraph: Learn more
+    - heading "Husqvarna Connect" [level=3]
+  - heading "Which leaf blower to buy?" [level=2]
+  - paragraph: With our leaf blowers you can get rid of leaves, straw, grass, cobwebs, sand and gravel without any hard work. With high power, low vibrations and a smoother starting you can be sure your leaf blower will handle the task smoothly.
+  - paragraph:
+    - text: With high blowing capacity and an ergonomic design they are comfortable to use, choose the leaf blower that suits you the best. We have a category range of
+    - link "battery- and electric leaf blowers":
+      - /url: /uk/leaf-blowers/battery-electric-leaf-blowers/
+    - text: ","
+    - link "petrol leaf blowers":
+      - /url: /uk/leaf-blowers/petrol-leaf-blowers/
+    - text: and also
+    - link "professional leaf blowers":
+      - /url: /uk/leaf-blowers/professional-blowers/
+    - text: if you are in the commercial sector. Our
+    - link "leaf blower buying guide":
+      - /url: /uk/learn-and-discover/buying-a-leaf-blower/
+    - text: can help you find the best solution for your needs.
+  - button "Show more":
+    - img
+    - text: Show more
+- contentinfo:
+  - paragraph: You're at Husqvarna Forest & Garden UK
+  - paragraph: Fueled by our passion for innovation since 1689, Husqvarna provides professional forest, park and garden products. Performance and usability meet safety and environmental care in our leading-edge innovations, where battery solutions and robotics lead the way.
+  - paragraph: Stay updated!
+  - paragraph: Sign-up today to receive updates, news, inspiration and offers from Husqvarna.
+  - link "Consumer":
+    - /url: /uk/newsletter/
+  - paragraph
+  - link "Professional":
+    - /url: /uk/professional-newsletter/
+  - paragraph: Explore our range
+  - link "Robotic Lawn Mowers":
+    - /url: /uk/robotic-lawn-mowers/
+  - link "Lawn Mowers":
+    - /url: /uk/lawn-mowers/
+  - link "Battery Products":
+    - /url: /uk/battery-products/
+  - link "Chainsaws":
+    - /url: /uk/chainsaws/
+  - link "Grass Trimmers":
+    - /url: /uk/grass-trimmers/
+  - link "Hedge Trimmers":
+    - /url: /uk/hedge-trimmers/
+  - link "Leaf Blowers":
+    - /url: /uk/leaf-blowers/
+  - link "Ride-On Front Mowers":
+    - /url: /uk/ride-on-front-mowers/
+  - paragraph: Useful links
+  - link "Husqvarna MyPages":
+    - /url: https://mypages.husqvarna.com/
+  - link "Dealer Locator":
+    - /url: /uk/dealer-locator/
+  - link "Contact Us":
+    - /url: /uk/support/contact-us/
+  - link "News & Media":
+    - /url: /uk/learn-and-discover/?content-tags=4bf42c59361351a4ac05da0f12fc9043
+  - link "Offers":
+    - /url: /uk/learn-and-discover/?content-tags=615f2129c8fb5e35924d62ac7619941e
+  - link "Husqvarna Careers":
+    - /url: https://www.husqvarnagroup.com/en/join-us
+  - button "Legal Product Information":
+    - text: Legal Product Information
+    - img
+  - button "Ecommerce Information":
+    - text: Ecommerce Information
+    - img
+  - button "Other Husqvarna Sites":
+    - text: Other Husqvarna Sites
+    - img
+  - link "Husqvarna's take on sustainability":
+    - /url: /uk/learn-and-discover/husqvarnas-take-on-sustainability/
+  - list:
+    - listitem:
+      - link "Visit us on Facebook":
+        - /url: https://www.facebook.com/HusqvarnaUK/
+    - listitem:
+      - link "Instagram":
+        - /url: https://www.instagram.com/husqvarnauk/
+    - listitem:
+      - link "YouTube":
+        - /url: https://www.youtube.com/user/HusqvarnaUK
+    - listitem:
+      - link "LinkedIn":
+        - /url: https://www.linkedin.com/company/husqvarnauk/
+    - listitem:
+      - link "Twitter":
+        - /url: https://twitter.com/uk_husqvarna
+  - text: "© Husqvarna AB (publ). All rights reserved. Husqvarna UK Limited is authorised and regulated by the Financial Conduct Authority (FRN: 724585). We act as a regulated consumer hire provider. Finance is subject to status, terms and conditions apply. If you would like to know how we handle complaints, please ask for a copy of our complaints handling process. You can also find information about referring a complaint to the Financial Ombudsman Service (FOS) at financial-ombudsman.org.uk. All listed prices are recommended retail prices (incl. VAT) unless the product is available for direct purchase on this site. BEWARE of Fraudulent Sites."
+  - list:
+    - listitem:
+      - link "Cookie Policy":
+        - /url: /uk/cookies/
+    - listitem:
+      - link "Terms Of Use":
+        - /url: /uk/terms-of-use/
+    - listitem:
+      - link "Privacy Notice":
+        - /url: https://privacyportal.husqvarnagroup.com/uk/privacy-notice/
+    - listitem:
+      - link "Imprint":
+        - /url: /uk/imprint/
+    - listitem:
+      - link "Cyber Security Report":
+        - /url: https://cybersecurity.husqvarnagroup.com/
+    - listitem:
+      - link "Modern Slavery Act":
+        - /url: /uk/modern-slavery-act/
+  - link "Go to homepage":
+    - /url: /uk/
+    - img "Go to homepage"
+  - img "Visa"
+  - img "Mastercard"
+  - img "American Express"
+  - img "PayPal"
+  - img "Klarna"
+```
